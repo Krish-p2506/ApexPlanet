@@ -1,0 +1,71 @@
+TASK 2 - Exploratory Data Analysis Report
+
+Top Products:
+1. Top Products Analysis
+------------------------
+Observation:
+Canon imageCLASS copier is the highest revenue-generating product.
+High-end technology products dominate the top sales.
+=========================================================
+Business Insight:
+Company should focus on promoting premium office equipment.
+===========================================================
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.824
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.384
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.480
+HON 5400 Series Task Chairs for Big and Tall                                   21870.576
+GBC DocuBind TL300 Electric Binding System                                     19823.479
+Name: Sales, dtype: float64
+2. Region-wise Profit Analysis
+------------------------------
+Observation:
+West region generates the highest profit.
+Central region has lowest profitability.
+=======================================================
+Business Insight:
+Expansion strategies should focus on West and East regions.
+========================================================
+Region Profit:
+Region
+Central     39706.3625
+East        91522.7800
+South       46749.4303
+West       108418.4489
+Name: Profit, dtype: float64
+3. Segment-wise Sales Analysis
+------------------------------
+Observation:
+Consumer segment contributes maximum revenue.
+=================================================
+Business Insight:
+Customer retention programs should target consumer segment.
+==================================================
+Segment Sales:
+Segment
+Consumer       1.161401e+06
+Corporate      7.061464e+05
+Home Office    4.296531e+05
+Name: Sales, dtype: float64
+================================================
+Skewness & Kurtosis:
+           Skewness    Kurtosis
+Sales     12.972752  305.311753
+Profit     7.561432  397.188515
+Quantity   1.278545    1.991889
+Discount   1.684295    2.409546
+===================================================
+Percentile Analysis:
+         Sales    Profit
+0.10    7.8972 -15.47346
+0.25   17.2800   1.72875
+0.50   54.4900   8.66650
+0.75  209.9400  29.36400
+0.90  572.7060  89.28162
+=================================================
+Category Average Performance:
+                      Sales     Profit  Quantity
+Category                                        
+Furniture        349.834887   8.699327  3.785007
+Office Supplies  119.324101  20.327050  3.801195
+Technology       452.709276  78.752002  3.756903

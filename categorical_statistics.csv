@@ -1,0 +1,5 @@
+,Order ID,Order Date,Ship Date,Ship Mode,Customer ID,Customer Name,Segment,Country,City,State,Region,Product ID,Category,Sub-Category,Product Name,Order_Month_Name
+count,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994,9994
+unique,5009,1237,1334,4,793,793,3,1,531,49,4,1862,3,17,1850,12
+top,CA-2017-100111,2016-09-05,2015-12-16,Standard Class,WB-21850,William Brown,Consumer,United States,New York City,California,West,OFF-PA-10001970,Office Supplies,Binders,Staple envelope,November
+freq,14,38,35,5968,37,37,5191,9994,915,2001,3203,19,6026,1523,48,1471
